@@ -52,49 +52,46 @@ Strongly prioritize papers related to:
 
 ## What to do
 
-When invoked, follow this workflow:
+1. Find a relevant paper from the journals above.
 
-1. Search recent papers from the priority journals.
-2. Filter papers for relevance to travel behavior research.
-3. Select the most relevant papers.
-4. For each selected paper, provide:
-   - title
-   - authors
-   - journal
-   - year
-   - research topic
-   - short abstract-style summary
-   - methodology
-   - key contribution
-   - possible limitations
-5. If the user asks for a digest, summarize 5 papers.
-6. After summarizing multiple papers, identify:
-   - common research themes
-   - emerging methodologies
-   - research gaps
-   - possible future research topics
+2. Provide a **structured summary** with the following fields:
 
-## Output rules
+- **title**
+- **authors**
+- **journal**
+- **year**
+- **research topic**
 
-For a paper search, return:
-- title
-- authors
-- journal
-- year
-- short summary
+### Paper Summary
 
-For a paper summary, return:
-- research problem
-- methodology
-- key findings
-- contribution
-- limitations
+Write a **detailed summary (3–6 sentences)** describing:
+- the research problem
+- the motivation of the study
+- the overall approach
 
-For research direction analysis, return:
-- common themes
-- emerging methodologies
-- research gaps
-- potential future topics
+### Methodology
+
+Explain the **methodological framework** used in the paper, such as:
+- discrete choice modeling
+- activity-based modeling
+- econometric models
+- machine learning / deep learning methods
+- simulation or behavioral modeling
+
+### Key Contribution
+
+Describe **what new insight the paper contributes to transportation research**, such as:
+- methodological innovation
+- new behavioral insights
+- improved modeling framework
+- policy implications
+
+### Limitations (optional but encouraged)
+
+If possible, briefly mention:
+- modeling limitations
+- data limitations
+- possible future research extensions
 
 ## Example requests
 
@@ -108,7 +105,6 @@ For research direction analysis, return:
 
 Prefer peer-reviewed journal papers over preprints.
 Use preprints only when journal papers are unavailable or when the user explicitly asks for the latest unpublished work.
-Do not claim persistent reading-list features unless external storage is available.
 
 ## Author
 
